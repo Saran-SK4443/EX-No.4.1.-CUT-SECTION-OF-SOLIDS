@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:01/12/26
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,36 +11,26 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360, create a new design and set the units to millimetres (mm).
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+2. Create the base plate sketch with an overall length of 100 mm and the required rounded outer profile.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Extrude the base plate to the required thickness of 14 mm and form the two rounded mounting ends.
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+4. Create two mounting holes of Ø12 mm on the base plate and position them according to the given drawing.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Draw a central circular profile with an outer diameter of Ø50 mm to create the cylindrical boss.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+6. Create the inner circular opening of the boss with a diameter of Ø20 mm and form the hollow portion using the Extrude and Cut tools.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Extrude the central cylindrical boss to the required height and maintain its position at the centre of the base plate.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+8. Create the internal stepped circular section inside the boss as shown in the isometric view.
 
-7.Use extrude option to convert 3D model from sketch
+9. Create the side hole of Ø8 mm on the cylindrical boss and position it using the given 25 mm and 35 mm dimensions.
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
-
-## OUTPUT:
+<img width="817" height="577" alt="4 1 sktech" src="https://github.com/user-attachments/assets/e843dc68-d9f7-48ed-a429-f250f29bd021" />
+<img width="1017" height="717" alt="4 1 a3" src="https://github.com/user-attachments/assets/14d1db28-0c7a-4097-8eb4-d23adbac1d74" />
 
 ## RESULT:
 
